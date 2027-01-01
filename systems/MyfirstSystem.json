@@ -1,0 +1,23 @@
+{
+    "$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/star_system_schema.json",
+    "canEnterViaWarpDrive": true,
+    "startHere": false,
+    "respawnHere": true,
+    "GlobalMusic": {
+        "travelAudio": "planets/assets/Travel Audio.mp3"
+    },
+    "Vessel": {
+        "coords": {
+            "x": [1],
+            "y": [0],
+            "z": [1]
+        },
+        "vesselSpawn": {
+            "position": {
+                "x": 0,
+                "y": 0,
+                "z": 8000
+            }
+        }
+    }
+}
